@@ -8,25 +8,32 @@
 
 VoxoraAudioKit is an audio noise-reduction technology developed by Voxora using digital signal processing (DSP).
 
-This repository provides a demonstration of its noise-reduction capabilities through original and processed audio recordings.
+This public repository showcases its noise-reduction capabilities through original and processed audio recordings.
 
 ## Audio Demonstration
 
-Listen to both recordings and compare the difference.
+Experience the difference by listening to both recordings.
 
 ### Before Noise Reduction
 
 Original voice recording containing background noise.
 
-[Download Original Audio – WAV](Demo/Before_Noise_Reduction.wav)
+[**Download Original Audio – WAV**](Demo/Before_Noise_Reduction.wav)
 
 ### After Noise Reduction
 
 The same voice recording processed using VoxoraAudioKit.
 
-[Download Noise-Reduced Audio – WAV](Demo/After_Noise_Reduction.wav)
+[**Download Noise-Reduced Audio – WAV**](Demo/After_Noise_Reduction.wav)
 
-**Compare the recordings and experience the difference.**
+### Compare the Results
+
+Evaluate the recordings for:
+
+- Background noise suppression
+- Voice clarity
+- Preservation of speech levels
+- Overall audio quality
 
 ## What VoxoraAudioKit Offers
 
@@ -35,19 +42,21 @@ The same voice recording processed using VoxoraAudioKit.
 - Voice recording noise reduction
 - Offline audio processing
 - WAV output generation
-- Swift-based iOS SDK
+- Swift-based iOS technology
 
 ## Technology
 
 VoxoraAudioKit uses digital signal processing techniques to estimate background noise and suppress unwanted noise while preserving voice levels.
 
-## Evaluation
+## Evaluation and Licensing
 
-This repository is intended to demonstrate the noise-reduction results of VoxoraAudioKit.
+This repository is intended for demonstration and evaluation of VoxoraAudioKit's noise-reduction results.
 
-The audio files are available for download and evaluation.
+The audio demonstration files are publicly available for listening and evaluation.
 
-The SDK is currently available free of charge for evaluation and testing under a separate license. Commercial application usage requires prior written permission from Voxora.
+The SDK is available separately for evaluation under a limited evaluation license. Commercial application usage requires prior written permission and a separate agreement with Voxora.
+
+See the [LICENSE](LICENSE) file for applicable terms.
 
 ## Future Development
 
@@ -61,6 +70,4 @@ The SDK is currently available free of charge for evaluation and testing under a
 Copyright © 2026 Voxora. All rights reserved.
 
 VoxoraAudioKit is developed and maintained by Voxora.
-
-See the LICENSE file for applicable usage terms.
 
