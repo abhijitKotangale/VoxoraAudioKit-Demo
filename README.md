@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/voxora-audiokit-logo.png" width="220" alt="VoxoraAudioKit Logo">
+</p>
+
 # VoxoraAudioKit
 
 **Offline Audio Noise Reduction for iOS**
