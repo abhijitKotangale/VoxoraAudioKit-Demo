@@ -1,0 +1,60 @@
+VOXORAAUDIOKIT FREE EVALUATION LICENSE
+
+Copyright © 2026 Voxora. All rights reserved.
+
+1. OWNERSHIP
+
+VoxoraAudioKit, including its source code, DSP algorithms, architecture,
+documentation, and associated materials, is owned by Voxora.
+
+No ownership or intellectual property rights are transferred to users
+under this license.
+
+2. PERMITTED USE
+
+Voxora grants developers a limited, non-exclusive, non-transferable,
+revocable permission to use VoxoraAudioKit solely for personal learning,
+evaluation, experimentation, and testing.
+
+Developers may:
+- Evaluate the SDK's noise-reduction capabilities.
+- Test their own audio recordings.
+- Generate and listen to processed audio files.
+- Use the SDK in non-commercial evaluation projects.
+
+3. RESTRICTIONS
+
+Without prior written permission from Voxora, users may not:
+
+- Publish or distribute commercial applications incorporating VoxoraAudioKit.
+- Sell, sublicense, or redistribute the SDK.
+- Republish the SDK or its source code as their own product.
+- Create and distribute modified or derivative versions of the SDK.
+- Use the SDK to develop or distribute a competing commercial
+  noise-reduction SDK.
+- Remove copyright or ownership notices.
+
+4. NO COMMERCIAL RIGHTS
+
+This evaluation license does not grant commercial usage rights.
+
+Commercial usage requires a separate written agreement with Voxora.
+
+5. NO WARRANTY
+
+VoxoraAudioKit is provided "AS IS", without warranties of any kind,
+express or implied.
+
+6. TERMINATION
+
+Voxora may revoke evaluation permission if these terms are violated.
+
+Upon termination, users must stop using the SDK and delete copies
+obtained under this license.
+
+7. CONTACT
+
+For commercial licensing, permissions, or other inquiries, contact the
+Voxora owner through the official project repository.
+
+END OF LICENSE
